@@ -1,0 +1,16 @@
+# ==========================================
+# DOCKER COMPOSE - DESPLIEGUE DE LA API
+# ==========================================
+
+services:
+  api-viviendas:
+    build: .
+    container_name: proyecto_viviendas_api
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./logs:/app/logs
+      - ./database:/app/database
+    restart: unless-stopped

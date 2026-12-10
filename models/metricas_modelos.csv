@@ -1,0 +1,3 @@
+Modelo,MAE_DOP,RMSE_DOP,R2
+Regresión Lineal,1807719.89,2368915.8,0.9144
+Random Forest Regressor,1618377.4,2103694.58,0.9325

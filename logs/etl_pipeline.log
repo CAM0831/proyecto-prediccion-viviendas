@@ -1,0 +1,9 @@
+2026-12-10 12:32:55,752 - INFO - === INICIO DEL PIPELINE ETL DE VIVIENDAS ===
+2026-12-10 12:32:55,752 - INFO - Iniciando extracción desde: data/viviendas_proyecto_ciencia_datos.csv
+2026-12-10 12:32:55,756 - INFO - Extracción exitosa. Registros leídos: 281
+2026-12-10 12:32:55,757 - INFO - Iniciando etapa de transformación y limpieza de datos.
+2026-12-10 12:32:55,767 - INFO - Transformación completada: 280 registros finales, 1 duplicado eliminado, 3 valores imputados.
+2026-12-10 12:32:55,767 - INFO - Iniciando etapa de carga de datos.
+2026-12-10 12:32:55,776 - INFO - Dataset limpio exportado en: data/viviendas_limpias.csv
+2026-12-10 12:32:55,802 - INFO - Carga en SQLite exitosa (database/viviendas.db). Registros verificados en tabla: 280
+2026-12-10 12:32:55,802 - INFO - === PIPELINE ETL FINALIZADO CON ÉXITO ===

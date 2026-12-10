@@ -1,0 +1,6 @@
+2026-12-10 12:33:07,708 - INFO - === INICIO DEL ENTRENAMIENTO DE MODELOS ===
+2026-12-10 12:33:07,713 - INFO - Registros reales utilizados para modelado: 279
+2026-12-10 12:33:07,716 - INFO - Entrenando Regresión Lineal...
+2026-12-10 12:33:07,733 - INFO - Entrenando Random Forest Regressor...
+2026-12-10 12:33:08,260 - INFO - Modelo seleccionado y guardado en models/modelo_viviendas.pkl: Random Forest Regressor (R2 = 0.9325)
+2026-12-10 12:33:08,260 - INFO - === ENTRENAMIENTO FINALIZADO CON ÉXITO ===
